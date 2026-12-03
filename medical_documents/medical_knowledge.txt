@@ -1,0 +1,69 @@
+DOCUMENT: Headaches
+SOURCE: NHS
+URL: https://www.nhs.uk/symptoms/headaches/
+
+Most headaches go away on their own and are not a sign of something more serious. Headaches can last from a short time to several days. Common causes and triggers include having a cold or flu, stress, drinking too much alcohol, poor posture, eyesight problems, not eating regular meals, dehydration, taking too many painkillers, and hormonal changes. Severe headaches can sometimes be associated with migraine or cluster headache. General self-care information on the NHS page includes drinking enough water, resting when unwell, relaxing, avoiding skipped meals, avoiding prolonged eye strain, and avoiding alcohol. Seek medical advice if a headache is not improving, is getting worse, or happens regularly. Urgent assessment is needed for headache with vision or eye problems, vomiting, or other concerning symptoms. Emergency warning signs include a sudden extremely painful headache, seizure, numbness or weakness, difficulty speaking or walking, confusion, loss of vision, a recent head injury, a very high temperature with a stiff neck, or a rash that does not fade when pressed. This information is educational and does not diagnose the cause of an individual's headache.
+
+---
+
+DOCUMENT: Tiredness and Fatigue
+SOURCE: NHS
+URL: https://www.nhs.uk/symptoms/tiredness-and-fatigue/
+
+It is normal to feel tired sometimes. Persistent tiredness without a clear reason may be a sign of a problem. Common causes include not getting enough sleep or insomnia, an unhealthy lifestyle, stress, depression, life challenges, hormonal changes, some illnesses, and some medical treatments or medicines. Conditions associated with fatigue can include sleep apnoea, iron deficiency anaemia, diabetes, an overactive thyroid, and ME/CFS. Symptoms alone cannot establish which condition is present. General wellbeing measures described by the NHS include a healthy diet, regular exercise, consistent sleep times, and a relaxing sleep environment. A person should not self-diagnose. Seek advice from a GP if tiredness lasts for weeks without explanation, affects daily life, or occurs with other concerning symptoms. Assessment and treatment depend on the cause.
+
+---
+
+DOCUMENT: Emergency Warning Signs
+SOURCE: MedlinePlus
+URL: https://www.medlineplus.gov/ency/patientinstructions/000593.htm
+
+Some symptoms require immediate emergency medical attention. MedlinePlus advises contacting the local emergency number when a person cannot wait for care. Examples include choking, stopped breathing, a head or neck injury with loss of consciousness or confusion, severe burns, severe chest pain or pressure, severe shortness of breath, a prolonged seizure or failure to wake promptly after a seizure, and sudden inability to speak, see, walk, or move. Sudden weakness or drooping on one side of the body is also an emergency warning sign. Other problems requiring emergency assessment can include trouble breathing, fainting, pain in the arm or jaw, an unusual or sudden severe headache, and dizziness or weakness that does not go away. Emergency symptoms should not be evaluated by an AI assistant. Contact local emergency services or go to an emergency department.
+
+---
+
+DOCUMENT: Headache Danger Signs
+SOURCE: MedlinePlus
+URL: https://medlineplus.gov/ency/patientinstructions/000424.htm
+
+Some headaches may indicate a serious problem and need urgent medical attention. Seek emergency help for a sudden explosive or extremely severe headache, the worst headache experienced, a headache with slurred speech, vision changes, difficulty moving the arms or legs, loss of balance, confusion, or memory loss, or a headache that is worsening. A headache with fever, stiff neck, nausea, or vomiting can also require urgent assessment. A headache after a head injury, a severe headache with a red eye, or a new headache in certain higher-risk situations also needs medical evaluation. Seek medical advice for recurring headaches, a change in headache pattern or intensity, or headaches that last more than a few days. This document provides general warning-sign information and cannot determine an individual's diagnosis.
+
+---
+
+DOCUMENT: Cough
+SOURCE: NHS
+URL: https://www.nhs.uk/symptoms/cough/
+
+A cough usually clears up on its own within 3 to 4 weeks. Most coughs are caused by a cold or flu. Other possible causes include smoking, heartburn or acid reflux, allergies, infections such as bronchitis or COVID-19, and mucus dripping down the back of the nose. General self-care information includes resting and drinking plenty of fluids. A pharmacist can provide advice about cough products, but medicines are not suitable for everyone and product information should be checked. Seek medical advice if a cough lasts more than 3 weeks, there is unexplained weight loss, or the person has a weakened immune system. Urgent advice is appropriate if a cough is very bad or quickly worsens, the person feels very unwell, has chest pain, finds it hard to breathe, or coughs up blood. Antibiotics are not normally prescribed for coughs unless a clinician identifies a reason.
+
+---
+
+DOCUMENT: Common Cold
+SOURCE: NHS
+URL: https://www.nhs.uk/conditions/common-cold/
+
+The common cold is a viral infection. Symptoms usually develop gradually over 2 to 3 days. Common symptoms include a blocked or runny nose, sneezing, sore throat, hoarse voice, cough, and feeling tired or unwell. Other symptoms can include a high temperature, aching muscles, loss of taste or smell, and pressure in the ears or face. People often begin to feel better in about 1 to 2 weeks. General self-care information includes rest and fluids. Antibiotics do not treat ordinary colds because colds are caused by viruses. Seek medical advice if a high temperature lasts more than 3 days, symptoms worsen, there is shortness of breath or chest pain, symptoms do not improve after 10 days, or a cough lasts more than 3 weeks. People with long-term health conditions or weakened immune systems may need individual advice. Handwashing and using tissues can help reduce spread.
+
+---
+
+DOCUMENT: Fever in Adults
+SOURCE: NHS
+URL: https://www.nhs.uk/symptoms/fever-in-adults/
+
+A high temperature or fever in adults is usually considered to be 38 degrees Celsius or above, although normal body temperature varies between people and changes during the day. A person may feel hot, cold, shivery, or sweaty. Fever is often a symptom of an infection, such as a cold or flu. General self-care information includes resting and drinking enough fluids to avoid dehydration. The NHS advises seeking urgent medical advice if a high temperature is being treated at home but is not getting better or is getting worse. This page concerns adults; babies and children need age-specific guidance. A temperature reading alone does not identify the cause of a fever. This information cannot diagnose an infection.
+
+---
+
+DOCUMENT: Stomach Ache
+SOURCE: NHS
+URL: https://www.nhs.uk/symptoms/stomach-ache/
+
+Stomach ache has many possible causes and is not always a sign of something serious. Common causes can include trapped wind, indigestion, constipation, stomach bugs, and food poisoning. Other causes are possible, and symptoms alone cannot establish a diagnosis. Seek medical advice if pain, bloating, or indigestion does not go away or keeps returning. Urgent advice is appropriate if pain suddenly gets much worse, there is blood in the stool, or vomiting or diarrhoea does not go away after a few days. Immediate emergency assessment is advised for sudden severe stomach pain, vomiting blood, black sticky stools, inability to urinate, inability to pass stools or gas, or difficulty breathing. Do not use an AI assistant to diagnose abdominal pain.
+
+---
+
+DOCUMENT: Insomnia and Sleep Problems
+SOURCE: MedlinePlus
+URL: https://medlineplus.gov/insomnia.html
+
+Insomnia is a common sleep disorder involving difficulty falling asleep, staying asleep, or both. A person may sleep too little or have poor-quality sleep and may not feel refreshed after waking. Short-term insomnia can be associated with work stress, family pressures, or a traumatic event. Ongoing insomnia may be related to medical conditions, medicines, other sleep disorders, caffeine, tobacco, or alcohol. Symptoms can include lying awake for a long time, sleeping only for short periods, being awake for much of the night, waking too early, daytime sleepiness, low energy, irritability, anxiety, or difficulty concentrating and remembering. A healthcare provider may review medical history and sleep habits and may consider an examination or sleep study. Treatment depends on the cause and may include sleep-habit changes, counselling, or medicines selected by a clinician. Persistent sleep difficulties should be discussed with a healthcare professional.
